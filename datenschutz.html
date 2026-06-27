@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung – Nexurion Bot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #0d0f14;
+      --surface:   #13161e;
+      --border:    #1e2230;
+      --accent:    #5865f2;
+      --accent2:   #7289da;
+      --text:      #e2e5f0;
+      --muted:     #7b82a0;
+      --heading:   #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+
+    .logo-icon {
+      width: 46px;
+      height: 46px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+
+    header h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.6rem;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Sections ── */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s;
+    }
+
+    section:hover {
+      border-color: #2a3050;
+    }
+
+    section h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.05rem;
+      color: var(--heading);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-badge {
+      width: 30px;
+      height: 30px;
+      background: rgba(88, 101, 242, 0.15);
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    section p, section li {
+      color: var(--text);
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    section ul {
+      padding-left: 0;
+      list-style: none;
+    }
+
+    section ul li {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    section ul li:last-child {
+      border-bottom: none;
+    }
+
+    section ul li::before {
+      content: '→';
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: rgba(88, 101, 242, 0.08);
+      border: 1px solid rgba(88, 101, 242, 0.25);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: #a0a8d0;
+    }
+
+    /* ── Tag ── */
+    .tag {
+      display: inline-block;
+      background: rgba(88, 101, 242, 0.18);
+      color: var(--accent2);
+      border-radius: 6px;
+      padding: 2px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    /* ── Contact ── */
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-row:last-child { border-bottom: none; }
+
+    .contact-label {
+      color: var(--muted);
+      font-size: 0.85rem;
+      min-width: 110px;
+    }
+
+    .contact-value {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+    }
+
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media (max-width: 520px) {
+      section { padding: 20px 18px; }
+      header h1 { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-row">
+    <div class="logo-icon">🤖</div>
+    <h1>Nexurion Bot</h1>
+  </div>
+  <p>Datenschutzerklärung &nbsp;·&nbsp; Zuletzt aktualisiert: Juni 2026</p>
+</header>
+
+<main>
+
+  <section>
+    <h2><span class="icon-badge">📋</span> Allgemeines</h2>
+    <p>
+      Diese Datenschutzerklärung beschreibt, welche Daten der <strong>Nexurion Bot</strong> erhebt,
+      wie sie verwendet werden und welche Rechte du als Nutzer hast.
+      Der Bot wird im Rahmen von Discord-Servern betrieben und unterliegt den
+      <a href="https://discord.com/privacy" target="_blank">Datenschutzbestimmungen von Discord</a>.
+    </p>
+    <div class="highlight">
+      Der Nexurion Bot speichert <strong>keine</strong> Nachrichteninhalte, Chat-Logs oder persönliche Informationen
+      über dich – nur die unten aufgeführten technisch notwendigen Daten.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon-badge">💾</span> Erhobene Daten <span class="tag">Minimal</span></h2>
+    <p style="margin-bottom:14px">Der Bot erhebt und speichert ausschließlich folgende Daten:</p>
+    <ul>
+      <li>
+        <span><strong>Discord User-IDs</strong> – zur Identifikation von Nutzern, die auf der Blacklist eingetragen sind oder Bot-Befehle nutzen.</span>
+      </li>
+      <li>
+        <span><strong>Discord Server-IDs (Guild-IDs)</strong> – zur serverbezogenen Verwaltung von Funktionen wie Radio-Sitzungen und Berechtigungen.</span>
+      </li>
+      <li>
+        <span><strong>Blacklist-Daten</strong> – User-IDs von Nutzern, denen die Bot-Nutzung untersagt wurde, gespeichert in einer lokalen <code>blacklist.json</code>-Datei auf dem Server des Bot-Betreibers.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="icon-badge">🎯</span> Zweck der Datenverarbeitung</h2>
+    <ul>
+      <li>Steuerung von Zugriffsrechten und Berechtigungen innerhalb des Bots</li>
+      <li>Sperrung missbräuchlicher Nutzer über die Blacklist-Funktion</li>
+      <li>Sitzungsverwaltung für Radio- und Musikfunktionen (nur im Arbeitsspeicher, nicht dauerhaft)</li>
+    </ul>
+    <div class="highlight">
+      Sitzungsdaten (z. B. aktive Radio-Kanäle) existieren <strong>nur im RAM</strong> und werden beim Neustart des Bots automatisch gelöscht.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon-badge">🔒</span> Datenspeicherung & Sicherheit</h2>
+    <p>
+      Die <code>blacklist.json</code> wird lokal auf dem Server des Betreibers gespeichert und ist nicht öffentlich zugänglich.
+      Es werden keine Daten an Dritte weitergegeben, verkauft oder für Werbezwecke genutzt.
+      Daten werden nur so lange gespeichert, wie sie für den Betrieb des Bots notwendig sind.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon-badge">✅</span> Deine Rechte</h2>
+    <ul>
+      <li>Du hast das Recht auf <strong>Auskunft</strong>, welche Daten über dich gespeichert sind.</li>
+      <li>Du hast das Recht auf <strong>Löschung</strong> deiner gespeicherten Daten (z. B. Entfernung von der Blacklist).</li>
+      <li>Du kannst jederzeit <strong>Widerspruch</strong> gegen die Datenverarbeitung einlegen.</li>
+    </ul>
+    <div class="highlight">
+      Zur Ausübung deiner Rechte kontaktiere den Betreiber direkt über Discord.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon-badge">📬</span> Kontakt / Verantwortlicher</h2>
+    <div class="contact-row">
+      <span class="contact-label">Betreiber</span>
+      <span class="contact-value">Maik_og120</span>
+    </div>
+    <div class="contact-row">
+      <span class="contact-label">Plattform</span>
+      <span class="contact-value">Discord</span>
+    </div>
+    <div class="contact-row">
+      <span class="contact-label">Bot-Name</span>
+      <span class="contact-value">Nexurion Bot</span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="icon-badge">📝</span> Änderungen</h2>
+    <p>
+      Diese Datenschutzerklärung kann jederzeit aktualisiert werden.
+      Änderungen werden durch eine Aktualisierung des Datums oben auf dieser Seite kenntlich gemacht.
+      Die fortgesetzte Nutzung des Bots nach einer Änderung gilt als Zustimmung zur aktualisierten Erklärung.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Nexurion Bot · Betrieben von Maik_og120 · Nicht offiziell mit Discord Inc. verbunden
+</footer>
+
+</body>
+</html>
